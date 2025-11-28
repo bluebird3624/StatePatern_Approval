@@ -1,0 +1,77 @@
+*** Begin Patch
+*** Add File: /workspaces/StatePaternExample/StatePaternExample/.gitignore
++# See https://aka.ms/developer-repository-gitignore
++
++############################################################
++# Visual Studio / .NET
++############################################################
++
++# User-specific files
++.vs/
++*.suo
++*.user
++*.userosscache
++*.sln.docstates
++
++# Build results
++[Bb]in/
++[Oo]bj/
++*/bin/
++*/obj/
++
++# Visual Studio cache/options
++*.VC.db
++
++# Rider
++.idea/
++
++# VS Code
++.vscode/
++
++# NuGet
++*.nupkg
++packages/
++.nuget/
++project.lock.json
++project.fragment.lock.json
++artifacts/
++
++# Publish
++publish/
++dist/
++*.Publish.xml
++
++# ASP.NET Scaffolding
++ScaffoldingReadMe.txt
++
++# Logs and databases
++*.log
++*.sql
++*.sqlite
++*.db
++
++# Debugger
++*.pdb
++
++# Compiled files
++*.dll
++*.exe
++
++# Generated files
++*.g.cs
++*.generated.cs
++
++# User secrets and local settings (do not commit secrets)
++secrets.json
++local.settings.json
++appsettings.Development.json
++appsettings.*.Local.json
++
++# OS files
++.DS_Store
++Thumbs.db
++
++# VSIX
++*.vsix
++
+*** End Patch

@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "StatePaternExample.Controllers.TestAnApproval",
+    "Method": "GetStat",
+    "RelativePath": "api/TestAnApproval/GetApprovalStatuses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StatePaternExample.Controllers.TestAnApproval",
+    "Method": "Get",
+    "RelativePath": "api/TestAnApproval/TestAnApproval",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

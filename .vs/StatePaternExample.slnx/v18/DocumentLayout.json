@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\controllers\\testanapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\controllers\\testanapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\states\\enums\\coreinterfaces\\iworkflowengineinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\states\\enums\\coreinterfaces\\iworkflowengineinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\states\\enums\\coreinterfaces\\istateinterfaceinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\states\\enums\\coreinterfaces\\istateinterfaceinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\dbma\\models\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\dbma\\models\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\states\\enums\\documenttypedefinitions\\leavedocumentdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\states\\enums\\documenttypedefinitions\\leavedocumentdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\states\\enums\\coreinterfaces\\idocumenttypedefinitioninterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\states\\enums\\coreinterfaces\\idocumenttypedefinitioninterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|c:\\users\\roy.kipchumba\\source\\repos\\statepaternexample\\statepaternexample\\states\\enums\\documenttyepes\\document_types_enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32D95082-BC7C-4E3B-A88E-103466FAF79A}|StatePaternExample\\StatePaternExample.csproj|solutionrelative:statepaternexample\\states\\enums\\documenttyepes\\document_types_enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 2087,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d4078d1-5951-4ed1-ac0e-0a8099c1cce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "document_types_enum.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\DocumentTyepes\\document_types_enum.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\States\\Enums\\DocumentTyepes\\document_types_enum.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\DocumentTyepes\\document_types_enum.cs",
+              "RelativeToolTip": "StatePaternExample\\States\\Enums\\DocumentTyepes\\document_types_enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:09:35.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDocumentTypeDefinitionInterface.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\CoreInterfaces\\IDocumentTypeDefinitionInterface.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\States\\Enums\\CoreInterfaces\\IDocumentTypeDefinitionInterface.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\CoreInterfaces\\IDocumentTypeDefinitionInterface.cs",
+              "RelativeToolTip": "StatePaternExample\\States\\Enums\\CoreInterfaces\\IDocumentTypeDefinitionInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:06:28.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaveDocumentDefinition.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\DocumentTypeDefinitions\\LeaveDocumentDefinition.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\States\\Enums\\DocumentTypeDefinitions\\LeaveDocumentDefinition.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\DocumentTypeDefinitions\\LeaveDocumentDefinition.cs",
+              "RelativeToolTip": "StatePaternExample\\States\\Enums\\DocumentTypeDefinitions\\LeaveDocumentDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:06:22.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\Program.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\Program.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\Program.cs",
+              "RelativeToolTip": "StatePaternExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:35:37.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IWorkflowEngineInterface.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\CoreInterfaces\\IWorkflowEngineInterface.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\States\\Enums\\CoreInterfaces\\IWorkflowEngineInterface.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\CoreInterfaces\\IWorkflowEngineInterface.cs",
+              "RelativeToolTip": "StatePaternExample\\States\\Enums\\CoreInterfaces\\IWorkflowEngineInterface.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:17:25.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Leave.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\DBMa\\Models\\Leave.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\DBMa\\Models\\Leave.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\DBMa\\Models\\Leave.cs",
+              "RelativeToolTip": "StatePaternExample\\DBMa\\Models\\Leave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:15:12.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestAnApproval.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\Controllers\\TestAnApproval.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\Controllers\\TestAnApproval.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\Controllers\\TestAnApproval.cs",
+              "RelativeToolTip": "StatePaternExample\\Controllers\\TestAnApproval.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvyUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:53:19.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IStateInterFaceInterface.cs",
+              "DocumentMoniker": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\CoreInterfaces\\IStateInterFaceInterface.cs",
+              "RelativeDocumentMoniker": "StatePaternExample\\States\\Enums\\CoreInterfaces\\IStateInterFaceInterface.cs",
+              "ToolTip": "C:\\Users\\roy.kipchumba\\source\\repos\\StatePaternExample\\StatePaternExample\\States\\Enums\\CoreInterfaces\\IStateInterFaceInterface.cs",
+              "RelativeToolTip": "StatePaternExample\\States\\Enums\\CoreInterfaces\\IStateInterFaceInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:48:59.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1498,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1230,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

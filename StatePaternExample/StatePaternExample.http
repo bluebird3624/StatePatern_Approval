@@ -1,0 +1,6 @@
+@StatePaternExample_HostAddress = http://localhost:5128
+
+GET {{StatePaternExample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
